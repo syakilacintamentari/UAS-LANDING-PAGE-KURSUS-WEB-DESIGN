@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kursus Web Design</title>
+
+    <!-- Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="kursus-web-design.css" />
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="kursus-web-design.js" defer></script>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="logo">WebDesign Course</div>
+      <ul class="nav-links">
+        <li><a href="#header">Home</a></li>
+        <li><a href="#fitur">Fitur</a></li>
+        <li><a href="#" id="navDaftar">Daftar</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <header class="header" id="header">
+      <div class="hero-container">
+        <div class="header-text animate__animated animate__fadeInUp">
+          <h1>Beginner-Friendly Web Design Course</h1>
+          <h2>Kursus Web Design untuk Pemula</h2>
+          <p>
+            Kursus web design modern untuk pemula yang ingin memahami HTML, CSS,
+            JavaScript, dan jQuery secara praktis dan terstruktur hingga mampu
+            membuat website responsif sendiri.
+          </p>
+          <button class="btn-primary" id="btnDaftar">Daftar Sekarang</button>
+        </div>
+
+        <div class="hero-visual animate__animated animate__fadeInRight">
+          <div class="code-card">
+            <span>&lt;html&gt;</span>
+            <span class="indent">&lt;head&gt;</span>
+            <span class="indent">&lt;style&gt;Modern&lt;/style&gt;</span>
+            <span>&lt;/head&gt;</span>
+            <span>&lt;body&gt;</span>
+            <span class="indent">Build Your First Website</span>
+            <span>&lt;/body&gt;</span>
+            <span>&lt;/html&gt;</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- FITUR -->
+    <section class="fitur" id="fitur">
+      <h2>Fitur Kursus</h2>
+      <div class="menu-list">
+        <div class="menu-item">
+          <h3>Beginner-Friendly Material</h3>
+          <p class="desc">
+            Materi disusun khusus untuk pemula dengan penjelasan bertahap
+            menggunakan HTML, CSS, JavaScript, dan jQuery.
+          </p>
+        </div>
+        <div class="menu-item">
+          <h3>Hands-on Practice</h3>
+          <p class="desc">
+            Latihan praktik dan studi kasus agar peserta benar-benar memahami
+            penerapan materi.
+          </p>
+        </div>
+        <div class="menu-item">
+          <h3>Responsive Web Design</h3>
+          <p class="desc">
+            Belajar membuat website responsif yang nyaman di desktop, tablet,
+            dan mobile.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODAL -->
+    <div class="modal" id="daftarModal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Form Pendaftaran</h2>
+        <form id="RegistrationForm">
+          <input type="text" id="nama" placeholder="Nama Lengkap" />
+          <small class="error-text" id="namaError"></small>
+
+          <input type="email" id="email" placeholder="Email Aktif" />
+          <small class="error-text" id="emailError"></small>
+          <button type="submit">Daftar</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
